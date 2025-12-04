@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jmfikwi\\Downloads\\jm-filters-middleware\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3005131-E936-400E-9B59-C84924D9185D}|Notesbin\\Notesbin.csproj|c:\\users\\jmfikwi\\downloads\\jm-filters-middleware\\notesbin\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C3005131-E936-400E-9B59-C84924D9185D}|Notesbin\\Notesbin.csproj|solutionrelative:notesbin\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\jmfikwi\\Downloads\\jm-filters-middleware\\Notesbin\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Notesbin\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\jmfikwi\\Downloads\\jm-filters-middleware\\Notesbin\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Notesbin\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-04T19:20:59.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

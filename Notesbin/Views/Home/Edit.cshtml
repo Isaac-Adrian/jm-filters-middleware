@@ -1,0 +1,29 @@
+@model Notesbin.Models.Note
+
+<h2>Edit</h2>
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="Title"></label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Body"></label>
+        <textarea asp-for="Body" class="form-control"></textarea>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="StartAt"></label>
+        <input asp-for="StartAt" class="form-control" type="datetime-local" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="EndAt"></label>
+        <input asp-for="EndAt" class="form-control" type="datetime-local" />
+    </div>
+
+    <input type="submit" value="Save" class="btn btn-primary" />
+</form>
